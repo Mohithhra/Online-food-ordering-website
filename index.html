@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Food Ordering System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>🍽️ Online Food Ordering System</h1>
+
+<div class="container">
+
+<div class="menu">
+
+<div class="food">
+<h3>Burger</h3>
+<p>₹120</p>
+<button onclick="addToCart('Burger',120)">Add to Cart</button>
+</div>
+
+<div class="food">
+<h3>Pizza</h3>
+<p>₹250</p>
+<button onclick="addToCart('pizza',250)">Add to Cart</button>
+</div>
+
+<div class="food">
+<h3>Sandwitch</h3>
+<p>₹90</p>
+<button onclick="addToCart('Sandwitch',90)">Add to Cart</button>
+</div>
+
+<div class="food">
+<h3>Fries</h3>
+<p>₹80</p>
+<button onclick="addToCart('Fries',80)">Add to Cart</button>
+</div>
+
+<div class="food">
+<h3>Juice</h3>
+<p>₹60</p>
+<button onclick="addToCart('Juice',60)">Add to Cart</button>
+</div>
+
+<div class="food">
+<h3>coffee</h3>
+<p>₹40</p>
+<button onclick="addToCart('Coffee',40)">Add to Cart</button>
+</div>
+
+</div>
+
+<div class="cart">
+
+<h2>Your Cart</h2>
+
+<table>
+
+<thead>
+<tr>
+<th>Item</th>
+<th>Qty</th>
+<th>Price</th>
+<th>Total</th>
+<th></th>
+</tr>
+</thead>
+
+<tbody id="cartBody">
+
+</tbody>
+
+</table>
+
+<div class="bill">
+
+<h3>Grand Total</h3>
+
+<h1>₹ <span id="grandTotal">0.00</span></h1>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
